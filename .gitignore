@@ -1,0 +1,15 @@
+# Bytecode and caches
+__pycache__/
+*.pyc
+
+# Virtual environments
+virtual/
+venv/
+.venv/
+
+# Environment / secrets
+.env
+
+# IDE/editor artifacts
+.vscode/
+.idea/
